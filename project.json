@@ -2,7 +2,7 @@
   "name": "Symmetry Stroller",
   "cat": "Maps & Data",
   "icon": "pin",
-  "desc": "Symmetry photo walks.",
+  "desc": "Symmetry photo walks around NY and the world.",
   "path": "symmetrystroller/",
   "live": true,
   "img": "icons/pin.jpg"
